@@ -10,9 +10,9 @@ base-version: '26.08'
 command: sable
 
 finish-args:
-  - --socket=fallback-x11
   - --socket=wayland
-  - --share=ipc
+  - --socket-if=x11:!has-wayland
+  - --share-if=ipc:!has-wayland
   - --share=network
   - --socket=pulseaudio
   - --filesystem=xdg-run/pipewire-0:ro
