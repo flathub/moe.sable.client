@@ -51,8 +51,8 @@ modules:
       - type: archive
         dest: sable
         strip-components: 1
-        url: https://git.sable.moe/SableClient/sable-next/releases/download/v26.12.3/sable-26.12.3-x64.tar.gz
-        sha256: 965e415d1aee87efbf7b86f524aae7f42afffd68eea9b6578f81ab5352b20cca
+        url: https://git.sable.moe/SableClient/sable-next/releases/download/v26.12.5/sable-26.12.5-x64.tar.gz
+        sha256: 85a84c68c1bd320cb98d50fd98d58038c5584f177e1befe894da670eeb5411ab
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -63,8 +63,8 @@ modules:
       - type: archive
         dest: sable
         strip-components: 1
-        url: https://git.sable.moe/SableClient/sable-next/releases/download/v26.12.3/sable-26.12.3-arm64.tar.gz
-        sha256: 00294eb707bbd06cb7b736eeacf0e0bd446b1a32fe70e0f8c65f0e706868d56f
+        url: https://git.sable.moe/SableClient/sable-next/releases/download/v26.12.5/sable-26.12.5-arm64.tar.gz
+        sha256: f316307acc6d5a1fae3fd6c44e2ef2c592fc346343a933ab02600ee02f8e48c0
         only-arches: [aarch64]
         x-checker-data:
           type: json
